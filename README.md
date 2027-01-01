@@ -36,4 +36,4 @@ Chromium via the deterministic `?shot=start|play|house|end&seed=1` scenes
 
 ![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg) ![make.fun rank](https://make.fun/badge/best-curling-game-20261228-2125/laizhengru/makefun-curling-20261228-2125/rank.svg) ![make.fun reward](https://make.fun/badge/best-curling-game-20261228-2125/laizhengru/makefun-curling-20261228-2125/reward.svg)
 
-make.fun bounty: https://make.fun/bounty/best-curling-game-20261228-2125
+[make.fun bounty](https://make.fun/bounty/best-curling-game-20261228-2125)
